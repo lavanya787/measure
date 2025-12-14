@@ -1,0 +1,7 @@
+{
+  "name": "Meazure",
+  "description": "Measure physical objects using AI computer vision and reference markers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
